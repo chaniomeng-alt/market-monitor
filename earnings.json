@@ -1,108 +1,108 @@
 {
- "updated": "2026-12-02T21:00:00+08:00",
- "updatedLabel": "12/02 21:00",
- "focus": "週三盤前期貨分化：杜指期貨升約 0.1%，標普 500 期貨跌約 0.3%，納指 100 期貨跌約 1%（Yahoo Finance，約 07:06 ET）。AI／晶片股反彈暫停，Nvidia 盤前約跌 2%，因議員就黃仁勳週二閉門聽證提出國安質疑；週四仍有公開聽證。股神巴菲特週二逝世，享年 96 歲。國債孳息續升，交易員加大對聯儲局 12/8–9 議息加息的押注：CME FedWatch 顯示加 25 基點機會近 90%，加 50 基點由前日 4% 升至約 10%。今日有 ADP 私企就業，週五有 11 月非農。今晚收市後焦點係 Salesforce 同 Snowflake。",
+ "updated": "2026-12-03T21:00:00+08:00",
+ "updatedLabel": "12/03 21:00",
+ "focus": "週四盤前期貨齊跌：杜指、標普 500 期貨各跌約 0.7%，納指 100 期貨跌約 0.6%（Yahoo Finance，約 07:31 ET）。今日黃仁勳出席參議院銀行委員會公開聽證，Nvidia 盤前變動不大。國安機構（NSA、CISA 等）警告前沿 AI 可能威脅加密系統，網絡安全股急升（Cloudflare 盤前約 +11%，Palo Alto 約 +9%，CrowdStrike／Zscaler 約 +8%），加密貨幣相關股則下跌（Coinbase 約 −15%，Strategy 約 −18%；CNBC）。開市前 Kroger 調整後 EPS $1.23（+17%，勝街），同店銷售（除燃料）僅 +0.1%，上調全年盈利指引但預期同店同經營溢利靠區間低位，盤前約跌 3%；Dollar General 收入 +4.5%、EPS $1.49 勝街並上調指引，盤前亦約跌 3%。交易員繼續消化 12/8–9 議息加息 25 基點嘅高機會，週五有 11 月非農。今晚收市後焦點係 Veeva、Ulta 同 DocuSign。",
  "stocks": [
   {
-   "name": "GitLab（GTLB）",
-   "date": "12/1 收市後",
-   "change": "盤前約 +27%",
+   "name": "Salesforce（CRM）",
+   "date": "12/2 收市後",
+   "change": "盤前約 −8.7%",
+   "changeTone": "down",
+   "metrics": [
+    {
+     "label": "Sales",
+     "value": "$11.6B",
+     "note": "+13% YoY · 勝街（LSEG 街估 $114.7 億；CNBC 報實際約 $116.3 億）",
+     "noteTone": "up"
+    },
+    {
+     "label": "非 GAAP EPS",
+     "value": "$4.14",
+     "note": "+27% YoY · 大勝街（LSEG 街估 $3.44）；GAAP EPS $2.47（+13%）",
+     "noteTone": "up"
+    }
+   ],
+   "bullets": [
+    "訂閱及支援收入 $111 億（+14%），含 Informatica 貢獻 $4.54 億；總收入含 Informatica $4.70 億。cRPO $336 億（+14%；固定匯率 +15%），RPO $653 億（+10%）。非 GAAP 經營利潤率 36.4%，GAAP 22.8%。經營現金流 $16 億（−29%），自由現金流約 $15 億（官方四捨五入；CNBC 報 $14.7 億），按年跌 33%，低過 StreetAccount 街估 $19.4 億。完成 $250 億加速回購最後結算，合共回購 1.33 億股（流通股減少 14%）；季度派息 $3.66 億。同期完成收購客服公司 Fin（前稱 Intercom，約 $36 億），並計劃以約 $56.6 億收購行銷公司 Braze；另推出 ChatGPTforce 插件",
+    "上調全年收入指引中位（名義貨幣 +$7,500 萬，固定匯率 +$1.75 億），全年收入 $462.5–464.0 億（+11%–12%）、非 GAAP EPS $17.31–17.33。但 Q4 指引收入 $121.4–122.9 億（+8%–10%；外匯約拖累 $5,000 萬），低過 LSEG 街估 $123.4 億；非 GAAP EPS $3.39–3.41，低過街估 $3.55。Q4 cRPO 增長指引約 9%（固定匯率約 10%），低過 StreetAccount 約 11%",
+    "季度數字勝出，但指引、合約增長同現金流都低過預期，股價受壓。週三收市 $192.37，週四盤前約 $175.44（−8.69%；Yahoo Finance，約 07:46 ET）。CNBC 稍早亦報盤前跌約 10%"
+   ],
+   "source": "來源：Salesforce IR 新聞稿、CNBC、Yahoo Finance"
+  },
+  {
+   "name": "Snowflake（SNOW）",
+   "date": "12/2 收市後",
+   "change": "盤前約 +4.5%",
    "changeTone": "up",
    "metrics": [
     {
      "label": "Sales",
-     "value": "$293.6M",
-     "note": "+20.2% YoY（去年 $244.4M）· 勝街（Investing.com／StreetInsider 街估約 $282.3M），亦高過公司指引 4.1%",
+     "value": "$1.74B",
+     "note": "+43% YoY · 勝街（LSEG 街估 $16.5 億）",
      "noteTone": "up"
     },
     {
      "label": "非 GAAP EPS",
-     "value": "$0.24",
-     "note": "−4% YoY（去年 $0.25）· 大勝街（街估 $0.20）；GAAP 每股虧損 $0.12",
-     "noteTone": "up"
+     "value": "$0.57",
+     "note": "約 +63% YoY（去年 $0.35）· 遜街（LSEG 街估 $0.60）；GAAP 每股虧損 $0.65（去年虧損 $0.87）",
+     "noteTone": "down"
     }
    ],
    "bullets": [
-    "CEO 指本季創預訂紀錄，Net ARR 按年 +56%，連續第二季加速。First Order 按年 +132%；ARR 超過 $10 萬嘅客戶 1,643 個（+17%）；美元淨留存率 119%，按季加快。Flex 採用令收入確認時間受 $600 萬影響。經營現金流 $6,350 萬，非 GAAP 經調整自由現金流 $5,100 萬。非 GAAP 經營利潤率 14.8%（去年 18%），經營溢利 $4,340 萬。季內回購約 310 萬股",
-    "上調全年指引：收入 $11.56–11.58 億（中位約 $11.57 億，高過街估約 $11.3 億）、非 GAAP EPS $0.90–0.91（街估約 $0.87）。Q4 指引收入 $3.12–3.14 億、非 GAAP EPS $0.19–0.20；Q4 指引未計入 Flex 影響",
-    "收入同盈利都大幅勝出，並再上調全年展望。週二收市 $47.57；盤後一度升約 28%，週三盤前約升 27%（約 $60.2；GuruFocus 報 +26.6%，Investing.com 報約 +28%）"
+    "產品收入 $16.817 億（+45%，上季總收入增速 37%、一年前產品收入增速 29%），連續第四季加速。淨收入留存率 129%（上季 126%）。RPO $95.7 億（+21%），低過 StreetAccount 街估 $101.9 億。超過 $100 萬產品收入嘅客戶 906 個（+32%），本季破紀錄有 78 個新跨過呢個門檻。非 GAAP 經營溢利 $2.882 億，經營利潤率 16.6%。CoWork 已覆蓋超過 8,500 個帳戶（季內新增逾 2,700 個）。Oracle 將成為首個以第一方服務喺 OCI 提供 Snowflake 嘅雲供應商；並擴大同 Microsoft 合作（未來約五年數十億美元 Azure 支出承諾）",
+    "上調全年產品收入指引至 $62.32 億（+39%，之前 $60.70 億／+36%），全年非 GAAP 經營利潤率指引由 14.5% 上調至 15.0%。Q4 產品收入指引 $17.19–17.24 億（+40%–41%）。CFO Brian Robins 因私人理由離職，由公司舊將 Brad Floering 接任",
+    "收入同全年展望勝出，但盈利同 RPO 略遜街。盤後一度升約 10%（CNBC），週三收市 $298.75，週四盤前約 $312.17（+4.53%；Yahoo Finance，約 07:46 ET）"
    ],
-   "source": "來源：GitLab IR 新聞稿、Investing.com、StreetInsider、GuruFocus"
+   "source": "來源：Snowflake SEC 業績稿／IR、CNBC、Yahoo Finance、Seeking Alpha"
   },
   {
-   "name": "MongoDB（MDB）",
-   "date": "12/1 收市後",
-   "change": "盤前約 −12%",
-   "changeTone": "down",
+   "name": "Five Below（FIVE）",
+   "date": "12/2 收市後",
+   "change": "盤前約 +5.0%",
+   "changeTone": "up",
    "metrics": [
     {
      "label": "Sales",
-     "value": "$781.7M",
-     "note": "+24% YoY · 勝街（Investing.com 街估 $762.5M）",
+     "value": "$1.30B",
+     "note": "+25.4% YoY（去年 $10.4 億）· 勝街（Yahoo Finance／Zacks 街估 $12.4 億，超預期約 4.7%）",
      "noteTone": "up"
     },
     {
-     "label": "非 GAAP EPS",
-     "value": "$1.68",
-     "note": "+27% YoY（去年 $1.32）· 勝街（街估 $1.61）；GAAP EPS $0.74（去年虧損 $0.02）",
+     "label": "EPS",
+     "value": "$1.55",
+     "note": "+135% YoY（去年 GAAP $0.66；調整後去年 $0.68）· 大勝街（Zacks 街估 $1.18，超預期約 31%）",
      "noteTone": "up"
     }
    ],
    "bullets": [
-    "Atlas 收入 +29%，Enterprise Advanced 及其他 +10%。訂閱收入 $7.577 億（+24%）。RPO $15.394 億（+55%），當期 RPO（cRPO）$8.314 億（+52%）。自由現金流 $1.692 億。連續第四季 GAAP 轉盈；非 GAAP 經營溢利 $1.610 億（去年 $1.231 億），經營利潤率按年改善約 100 基點。11 月以淨現金約 $1.64 億收購分析引擎 Firebolt",
-    "上調指引：Q4 收入 $8.14–8.19 億（街估 $8.062 億）、非 GAAP EPS $1.75–1.79（街估 $1.72）。全年收入 $30.55–30.60 億（街估 $30.27 億）、非 GAAP EPS $6.64–6.68（街估 $6.55）。公司指本季高過所有指引上限",
-    "業績同指引都勝街，但 Vital Knowledge 指超預期幅度偏溫和。CNBC 引 StreetAccount 指非 GAAP 毛利率 74.6%，略低過街估 74.9%（官方新聞稿四捨五入為 75%，去年 74%）。週二收市 $336.00，盤後約跌 9.6%，週三盤前約跌 11.8%（約 $296.50；Investing.com、stockanalysis）"
+    "同店銷售 +15.9%，高過五位分析師平均估 11%（Yahoo Finance／Zacks）。新開淨增 44 間店，期末 2,066 間（+8.3%）。經營溢利 $1.040 億（去年 $4,330 萬）。季內回購約 170 萬股，斥資約 $4.00 億",
+    "上調 Q4 同全年指引：Q4 銷售 $19.1–19.5 億、同店 +4%–6%、EPS $5.20–5.44。全年銷售 $57.6–58.0 億（之前 $56.3–57.1 億），高過 LSEG 街估 $57.3 億；全年同店 +12.6%–13.3%（之前 +10%–12%；LSEG 街估 12.1%）；調整後 EPS $10.57–10.81（之前 $9.83–10.31）",
+    "業績同假期季展望都明顯勝出。週三收市 $207.26，週四盤前約 $217.69（+5.03%；Yahoo Finance，約 07:46 ET）。CNBC 稍早報盤前升約 8%"
    ],
-   "source": "來源：MongoDB IR／SEC 8-K（Exhibit 99.1）、Investing.com、CNBC"
-  },
-  {
-   "name": "Marvell（MRVL）",
-   "date": "12/1 收市後",
-   "change": "盤前約 −6.5%",
-   "changeTone": "down",
-   "metrics": [
-    {
-     "label": "Sales",
-     "value": "$3.155B",
-     "note": "+52% YoY · 略勝街（Investing.com 街估約 $3.15B），高過公司指引中位 $520 萬",
-     "noteTone": "up"
-    },
-    {
-     "label": "非 GAAP EPS",
-     "value": "$1.11",
-     "note": "+46% YoY（去年 $0.76）· 略勝街（街估 $1.10）；GAAP EPS $0.75（去年 $0.33）",
-     "noteTone": "up"
-    }
-   ],
-   "bullets": [
-    "數據中心收入 $26.50 億（+75%，佔總收入約 84%）。通訊及其他收入 $5.048 億（−9%）。CEO 指 AI 相關訂單仍然非常強，預期 Q4 數據中心收入按年超過一倍。經營現金流創新高 $7.755 億。GAAP 毛利率 52.8%，非 GAAP 毛利率 58.4%。GAAP 純利 $6.931 億",
-    "Q4 指引收入 $39.0 億（±5%）、非 GAAP EPS $1.47（±$0.09）、GAAP EPS $0.89（±$0.09）。並再次上調 FY2028 收入展望（相對 10/6 Investor Day 指引；Investing.com 引述分析指新展望超過 $220 億，之前為 $200 億）。同日提交收購 Lumentum 嘅 S-4（11/1 公布全股票合併，官方暗示企業價值 $1,150 億），目標 2027 年曆年底完成；預計合併後首個完整年度對收入同非 GAAP 利潤率、EPS 有增厚，FY2031 合併非 GAAP EPS 目標超過 $35（單獨超過 $30）",
-    "業績同前瞻都改善，但投資者聚焦 Lumentum 交易嘅監管、攤薄同長期策略風險（William Blair 指交易會繼續構成股價壓力）。週二收市 $153.67，週三盤前約 $143.64（約 −6.5%；Public.com）；CNBC／Finviz 等報導跌幅約 6.7–7%"
-   ],
-   "source": "來源：Marvell IR 新聞稿及業績材料、Investing.com、CNBC、Public.com"
+   "source": "來源：Five Below IR 新聞稿、Yahoo Finance、CNBC"
   }
  ],
  "upcoming": [
   {
-   "date": "12/2",
-   "name": "Salesforce（CRM）",
-   "note": "週三收市後：本週最大美股業績。公司指引收入 $114.2–115.0億、非 GAAP EPS $3.42–3.44；街估收入約 $114.6億、EPS 約 $3.45（Newsquawk）。睇 AI 產品對增長同利潤率嘅貢獻。"
-  },
-  {
-   "date": "12/2",
-   "name": "Snowflake（SNOW）",
-   "note": "週三收市後：上季指引產品收入 $15.88–15.93億（+37%–38%）；街估總收入約 $16.5億、EPS 約 $0.60（Newsquawk）。睇 AI 數據工作負載帶動消耗。"
+   "date": "12/3",
+   "name": "Veeva（VEEV）",
+   "note": "週四收市後：生命科學雲軟件。街估非 GAAP EPS 約 $2.34、收入約 $9.35 億（Seeking Alpha）。睇生命科學客戶 IT 開支同訂閱增長。"
   },
   {
    "date": "12/3",
-   "name": "Kroger（KR）／Dollar General（DG）",
-   "note": "週四開市前：消費力溫度計：街估 EPS 分別約 $1.16、$1.41，收入約 $346億、$111億（Newsquawk）。Kroger 9 月已下調同店銷售指引。"
+   "name": "Ulta Beauty（ULTA）",
+   "note": "週四收市後：街估 EPS 約 $5.67–5.70、收入約 $30 億。假期前美妝零售需求溫度計。"
   },
   {
    "date": "12/3",
-   "name": "Veeva／Ulta／DocuSign／SentinelOne",
-   "note": "週四收市後：街估 Veeva EPS 約 $2.34、收入約 $9.35億；Ulta EPS 約 $5.63–5.67、收入約 $30億（Newsquawk／Alphastreet）。再加 DocuSign 同 SentinelOne，睇年底消費同企業軟件需求。"
+   "name": "DocuSign（DOCU）",
+   "note": "週四收市後：街估非 GAAP EPS 約 $1.18、收入約 $8.89 億（Alphastreet）。睇電子簽署同 AI 工作流程需求。"
+  },
+  {
+   "date": "12/3",
+   "name": "Samsara／Guidewire／SentinelOne",
+   "note": "週四收市後：再加企業軟件同網絡安全：Samsara（IOT）、Guidewire（GWRE）同 SentinelOne（S）都喺今晚收市後公布。"
   }
  ],
- "upcomingNote": "只列今個星期（12/1–12/4，日期為美東）。週五 12/4 無大型業績，焦點轉向非農就業數據。"
+ "upcomingNote": "只列今個星期（12/1–12/4，日期為美東）。週五 12/4 無大型業績，焦點轉向 11 月非農就業數據。"
 }
