@@ -1,118 +1,108 @@
 {
- "updated": "2026-12-08T20:46:00+08:00",
- "updatedLabel": "12/08 20:46",
- "focus": "週二期貨靠穩：杜指期貨升約 0.1%，標普 500 期貨升約 0.4%，納指 100 期貨升約 0.7%（Yahoo Finance，更新約 07:37 ET）。晶片股在連跌兩日後反彈，Nvidia 盤前升約 2.2%–2.4%，此前四個交易日累跌超過 16%，市場關注延遲提交嘅 10-Q 或於週三交出。本週焦點係週三聯儲議息（14:00 ET 公布決議），交易員普遍預期加息 25 基點至 4.00%–4.25%；週四 08:30 ET 公布 11 月 CPI。業績方面，AutoZone 盤前升約 2.6%，SailPoint 升約 1.9%；Toll Brothers 盤前跌約 7.3%，Thor Industries 跌約 10%，Ollie’s 跌約 7.6%（TheStockCatalyst，約 07:44 ET）。",
+ "updated": "2026-12-09T20:41:00+08:00",
+ "updatedLabel": "12/09 20:41",
+ "focus": "週三期貨偏軟：杜指期貨跌約 0.44%，標普 500 期貨跌約 0.57%，納指 100 期貨跌約 1.01%（MetaCap，約 07:41 ET）。今日焦點係聯儲議息（14:00 ET 公布決議），CME FedWatch 顯示交易員預期加息 25 基點嘅機會約 95%；Nvidia 延遲提交嘅 10-Q 今日係最後期限。業績方面，Chewy 盤前升約 10.9%，Synopsys 盤前升約 3.3%，Lululemon 盤前跌約 7.5%（Yahoo Finance，約 07:40 ET）。今晚收市後 Broadcom 同 Adobe 公布業績。",
  "stocks": [
   {
-   "name": "AutoZone（AZO）",
-   "date": "12/8 開市前",
-   "change": "盤前 +2.62%",
+   "name": "Chewy（CHWY）",
+   "date": "12/9 開市前",
+   "change": "盤前 +10.86%",
    "changeTone": "up",
    "metrics": [
     {
      "label": "Sales",
-     "value": "$4.96B",
-     "note": "+7.2% YoY（去年 $46.286 億）· 勝街（Investing.com 街估 $49.4 億）",
-     "noteTone": "up"
-    },
-    {
-     "label": "EPS",
-     "value": "$37.51",
-     "note": "+20.8% YoY（去年 $31.04）· 勝街（Investing.com 街估 $35.24）",
-     "noteTone": "up"
-    }
-   ],
-   "bullets": [
-    "同店銷售：美國本土 +3.5%，國際 +7.8%（固定匯率 +5.1%），全公司 +4.1%（固定匯率 +3.7%）。本土商業業務銷售 $14.0 億（+8.4%）。毛利率 52.7%，按年擴張 170 個基點，主要來自 167 個基點淨非現金 LIFO 收益。經營溢利 +14.7% 至 $8.994 億",
-    "季內全球淨增 50 間店，總店數 8,081；餘下財年計劃再開約 350 間。回購約 27.9 萬股，平均每股 $3,136，合共 $8.766 億。CEO Phil Daniele 指本土 DIY 表現轉強，交易宗數較上季改善",
-    "銷售同 EPS 都勝街。週二盤前 $3,321.87（+2.62%；TheStockCatalyst，約 07:44 ET）"
-   ],
-   "source": "來源：AutoZone IR 新聞稿、Investing.com、TheStockCatalyst"
-  },
-  {
-   "name": "SailPoint（SAIL）",
-   "date": "12/8 開市前",
-   "change": "盤前 +1.88%",
-   "changeTone": "up",
-   "metrics": [
-    {
-     "label": "Sales",
-     "value": "$328.6M",
-     "note": "+17% YoY · 大致符合街估（Benzinga 街估 $3.284 億）",
+     "value": "$3.38B",
+     "note": "+8.3% YoY（去年 $31.16 億）· 勝街（Zacks 街估 $33.5 億）",
      "noteTone": "up"
     },
     {
      "label": "經調整 EPS",
-     "value": "$0.08",
-     "note": "按年持平（去年 $0.08）· 符合街估；GAAP 淨虧損 $5,000 萬（去年虧損 $3,600 萬）",
-     "noteTone": "warn"
+     "value": "$0.39",
+     "note": "+21.9% YoY（去年 $0.32）· 勝街（Zacks 街估 $0.38）；GAAP 攤薄 EPS $0.19（+35.7%，去年 $0.14）",
+     "noteTone": "up"
     }
    ],
    "bullets": [
-    "總 ARR $13.0 億（+25%）。SaaS ARR $9.16 億（+37%），淨新增 SaaS ARR 增速加快至 +49%。AI 驅動 ARR 超過 $1.2 億，提早超越全年 $1 億目標。RPO 超過 $20 億（+29%），cRPO $9.9 億（+26%）",
-    "Q4 指引收入 $3.505–3.545 億（按年 +19% 至 +20%），經調整 EPS $0.10–0.11。全年收入指引 $12.68–12.72 億（按年 +18% 至 +19%），經調整 EPS $0.32–0.33。公司同時改變 ARR 匯率計算方法，由季末匯率改為按合約交易日匯率",
-    "收入輕微高過街估，經調整 EPS 符合預期，SaaS ARR 增長加速。週二盤前 $24.01（+1.88%；TheStockCatalyst，約 07:44 ET）"
+    "有機淨銷售 +6.4%（剔除 SmartPak 同 Modern Animal）。毛利率 30.1%，按年擴張 30 個基點。經調整 EBITDA $2.298 億，利潤率 6.8%，按年擴張 100 個基點。自由現金流 $2.174 億（+23.7%）",
+    "活躍客戶約 2,190 萬（+3.5%）。Autoship 客戶銷售 $28.6 億（+9.4%），佔總淨銷售 84.7%。CEO Sumit Singh 指淨銷售增速同經調整 EBITDA 利潤率都高過公司指引上限",
+    "收入同經調整 EPS 都勝街。週三盤前 $22.81（+10.86%；Yahoo Finance，約 07:40 ET）"
    ],
-   "source": "來源：SailPoint IR／8-K 新聞稿、TradingView、Benzinga、TheStockCatalyst"
+   "source": "來源：Chewy IR 新聞稿、AP／Zacks、Yahoo Finance"
   },
   {
-   "name": "Toll Brothers（TOL）",
-   "date": "12/7 收市後",
-   "change": "盤前 −7.34%",
+   "name": "Synopsys（SNPS）",
+   "date": "12/8 收市後",
+   "change": "盤前 +3.26%",
+   "changeTone": "up",
+   "metrics": [
+    {
+     "label": "Sales",
+     "value": "$2.61B",
+     "note": "+15.8% YoY（去年 $22.55 億）· 勝街（FactSet 街估 $25.6 億）",
+     "noteTone": "up"
+    },
+    {
+     "label": "經調整 EPS",
+     "value": "$4.42",
+     "note": "+52.4% YoY（去年 $2.90）· 勝街（FactSet 街估 $4.12）；GAAP 攤薄 EPS $0.84（去年 $2.39）",
+     "noteTone": "up"
+    }
+   ],
+   "bullets": [
+    "全年收入 $97.74 億（約 +39%），當中 Ansys 貢獻 $30.30 億。期末 backlog 約 $140 億，按季增加 $31 億，主要來自應用優化 IP 協議（包括 Amazon 多年期超過 $10 億協議）同 EDA 需求。第四季 Design IP 收入 $5.234 億（+28.5%）",
+    "Q1 FY2027 指引：收入 $28.25–28.75 億（中位數按年約 +18%），經調整 EPS $5.24–5.30，高過街估 $26.89 億同 $4.51。全年 FY2027 收入指引維持 $111–112 億，經調整 EPS $19.04–19.12",
+    "收入同經調整 EPS 都勝街，Q1 指引亦高過預期。週三盤前 $433.50（+3.26%；Yahoo Finance，約 07:40 ET）"
+   ],
+   "source": "來源：Synopsys IR／PR Newswire、CNBC、Benzinga、Yahoo Finance"
+  },
+  {
+   "name": "Lululemon（LULU）",
+   "date": "12/8 收市後",
+   "change": "盤前 −7.45%",
    "changeTone": "down",
    "metrics": [
     {
      "label": "Sales",
-     "value": "$3.63B",
-     "note": "+6% YoY（去年 $34.2 億）· 勝街（FactSet 街估約 $35.1 億）",
-     "noteTone": "up"
+     "value": "$2.34B",
+     "note": "−9% YoY（固定匯率 −10%；去年約 $26 億）",
+     "noteTone": "down"
     },
     {
      "label": "EPS",
-     "value": "$4.11",
-     "note": "−10.3% YoY（去年 $4.58）· 遜街（Investing.com 街估 $4.85）",
+     "value": "$1.74",
+     "note": "−32.8% YoY（去年 $2.59）· 含關稅退款每股 $0.56；剔除後約 $1.18",
      "noteTone": "down"
     }
    ],
    "bullets": [
-    "住宅銷售收入 $35.5 億（+4%，去年 $34.1 億），交付 3,432 伙。新簽約金額 $21.1 億（−17%，去年 $25.3 億），期末 backlog $48.1 億（−12%，去年 $54.9 億）。經調整住宅銷售毛利率 25.3%（去年 27.1%）。季內回購約 200 萬股，合共 $2.762 億",
-    "CEO 指按揭利率急升、經濟不明朗同市場波動，令買家需求明顯放緩。FY2027 交付指引 8,500–9,500 伙，遠低過共識約 10,649 伙（Seeking Alpha）。Q1 交付指引 1,600–1,700 伙，平均售價 $100–101 萬",
-    "收入勝街但 EPS 遜街，加上 2027 交付指引偏軟。週一盤後一度跌近 9%；週二盤前 $134.02（−7.34%；TheStockCatalyst，約 07:44 ET）"
+    "可比銷售 −13%（固定匯率 −14%）。美洲淨收入 −16%，美洲可比銷售 −19%；國際淨收入 +8%（固定匯率 +3%），國際可比銷售持平。毛利率 57.1%，按年擴張 150 個基點，當中 IEEPA 關稅退款 $8,550 萬推高毛利率 360 個基點",
+    "宣布退出鞋類，計劃 2027 年上半年停止銷售，預計第四季相關存貨撥備、資產減值同遣散費約 $3,000–3,500 萬。第四季收入指引 $30.30–31.30 億（按年 −14% 至 −17%）；全年收入指引下調至 $102.60–103.60 億（按年 −7% 至 −8%）",
+    "管理層指 Cyber Five 期間銷售偏軟，並下調全年展望。週三盤前 $88.96（−7.45%；Yahoo Finance，約 07:41 ET）"
    ],
-   "source": "來源：Toll Brothers IR 新聞稿、Investing.com、Seeking Alpha、MarketWatch、TheStockCatalyst"
+   "source": "來源：Lululemon IR 新聞稿、CNBC、Seeking Alpha、Yahoo Finance"
   }
  ],
  "upcoming": [
   {
-   "date": "12/8",
-   "name": "Synopsys（SNPS）",
-   "note": "週二收市後：第四季及全年，Investing.com 街估 EPS $4.12、收入 $25.6 億；官方電話會議 17:00 ET，晶片設計需求或為翌日 Broadcom 定調"
-  },
-  {
-   "date": "12/8",
-   "name": "Lululemon（LULU）",
-   "note": "週二收市後：FY2026 第三季，街估 EPS 約 $1.01；官方電話會議 16:30 ET，留意假期季指引"
-  },
-  {
    "date": "12/9",
    "name": "Broadcom（AVGO）",
-   "note": "週三收市後：本週最重磅：第四季及全年，Investing.com 街估 EPS $3.83、收入 $349 億；官方電話會議 17:00 ET，焦點係 AI 半導體需求同展望"
+   "note": "週三收市後：本週最重磅：第四季及全年，街估 EPS $3.83、收入約 $349 億；官方電話會議 17:00 ET，焦點係 AI 半導體需求同展望"
   },
   {
    "date": "12/9",
    "name": "Adobe（ADBE）",
-   "note": "週三收市後：第四季及全年，Investing.com 街估 EPS $6.33、收入 $68.3 億；官方電話會議 17:00 ET，留意 AI 軟件變現"
+   "note": "週三收市後：第四季及全年，Alphastreet 街估 EPS $6.33；官方電話會議 17:00 ET，留意 AI 軟件變現"
   },
   {
    "date": "12/10",
    "name": "Ciena（CIEN）",
-   "note": "週四開市前：光網絡設備，Alphastreet 街估 EPS $2.08；留意數據中心需求同 backlog"
+   "note": "週四開市前：光網絡設備，Alphastreet 街估 EPS $2.08、收入約 $17.6 億；留意數據中心需求同 backlog"
   },
   {
    "date": "12/10",
    "name": "Costco（COST）",
-   "note": "週四收市後：FY2027 首季，Investing.com 街估 EPS $4.92、收入 $745.4 億；留意同店銷售"
+   "note": "週四收市後：FY2027 首季，街估 EPS 約 $4.91–4.94；留意同店銷售"
   }
  ],
- "upcomingNote": "只列今個星期（12/7–12/11，日期為美東）。Toll Brothers（12/7 收市後）同 AutoZone、SailPoint（12/8 開市前）已公布，見上面重點股。週五 12/11 無大型業績。本週另有聯儲議息（週三 14:00 ET 公布決議）同 11 月 CPI（週四 08:30 ET）。"
+ "upcomingNote": "只列今個星期（12/7–12/11，日期為美東）。Chewy（12/9 開市前）同 Synopsys、Lululemon（12/8 收市後）已公布，見上面重點股。週五 12/11 無大型業績。本週另有聯儲議息（週三 14:00 ET 公布決議）同 11 月 CPI（週四 08:30 ET）。"
 }
