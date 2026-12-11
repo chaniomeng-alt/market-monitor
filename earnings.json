@@ -1,98 +1,87 @@
 {
- "updated": "2026-12-10T20:45:00+08:00",
- "updatedLabel": "12/10 20:45",
- "focus": "週四期貨偏軟：杜指期貨跌約 0.79%，標普 500 期貨跌約 0.57%，納指 100 期貨跌約 0.87%（Yahoo Finance，約 07:35 ET）。聯儲週三加息 25 基點，今日焦點係 08:30 ET 公布嘅 11 月 CPI。業績方面，Broadcom 盤前升約 1.7%，Adobe 盤前跌約 5.5%，Ciena 盤前跌約 5.2%（Yahoo Finance，約 07:45 ET）。今晚收市後 Costco 公布業績。",
+ "updated": "2026-12-11T20:40:00+08:00",
+ "updatedLabel": "12/11 20:40",
+ "focus": "週四受 AI 疑慮拖累，標普 500 跌 2.9%，納指跌逾 3%。週五期貨回穩：納指期貨升約 0.4%，標普 500 期貨升約 0.2%（Reuters，約 07:12 ET），油價大跌亦有助紓緩。業績方面，Costco 盤前微升約 0.4%，RH 盤前跌約 10.4%，Planet Labs 盤前跌約 13.0%（StockAnalysis，約 07:21–07:35 ET）。GameStop 因計劃以 ATM 方式發售最多 6 億股，盤前跌約 14%，屬融資消息而非業績。",
  "stocks": [
   {
-   "name": "Ciena（CIEN）",
-   "date": "12/10 開市前",
-   "change": "盤前 −5.20%",
-   "changeTone": "down",
-   "metrics": [
-    {
-     "label": "Sales",
-     "value": "$1.80B",
-     "note": "+33.0% YoY（去年 $13.52 億）· 勝街（Zacks 街估 $17.6 億）",
-     "noteTone": "up"
-    },
-    {
-     "label": "經調整 EPS",
-     "value": "$1.89",
-     "note": "+107.7% YoY（去年 $0.91）· 遜街（Zacks 街估 $2.05）；GAAP 攤薄 EPS $1.47（去年 $0.13）",
-     "noteTone": "warn"
-    }
-   ],
-   "bullets": [
-    "全年收入 $64.7 億（+35.6%）。經調整毛利率 41.5%，按年跌 1.9 個百分點；公司指第四季毛利率主要受超出預期嘅非現金過剩及過時存貨撥備拖累約 3.4 個百分點，主要同 Routing and Switching 同舊款 6500 產品有關。經調整經營利潤率 18.3%，按年擴張 5.1 個百分點",
-    "管理層指錄得紀錄訂單同 backlog。上調 FY2027 收入指引至 $86 億 ± $2 億（中位數按年 +33%）。Q1 FY2027 收入指引 $18.5 億 ± $0.5 億。董事會新批最多 $50 億回購",
-    "收入勝街，但經調整 EPS 遜街，加上毛利率受存貨撥備拖累。週四盤前 $250.50（−5.20%；Yahoo Finance，約 07:45 ET）"
-   ],
-   "source": "來源：Ciena IR／Business Wire、AP／Zacks、Yahoo Finance"
-  },
-  {
-   "name": "Broadcom（AVGO）",
-   "date": "12/9 收市後",
-   "change": "盤前 +1.73%",
+   "name": "Costco（COST）",
+   "date": "12/10 收市後",
+   "change": "盤前 +0.44%",
    "changeTone": "up",
    "metrics": [
     {
      "label": "Sales",
-     "value": "$35.44B",
-     "note": "+97% YoY（去年 $180.15 億）· 勝街（LSEG 街估 $348.8 億）",
+     "value": "$75.77B",
+     "note": "+12.6% YoY（總收入，含會員費）· 勝街（街估約 $749–750 億）",
      "noteTone": "up"
     },
     {
-     "label": "經調整 EPS",
-     "value": "$3.91",
-     "note": "+101% YoY（去年 $1.95）· 勝街（LSEG 街估 $3.81）；GAAP 攤薄 EPS $3.22（+85%，去年 $1.74）",
+     "label": "攤薄 EPS",
+     "value": "$5.66",
+     "note": "+25.8% YoY（去年 $4.50）· 勝街（街估約 $4.94–4.96）",
      "noteTone": "up"
     }
    ],
    "bullets": [
-    "AI 半導體收入 $223 億，按年 +245%，高過 StreetAccount 街估 $213 億。半導體方案收入 $265.34 億（+140%），基建軟件 $89.08 億（+28%）。自由現金流 $133 億，佔收入 38%",
-    "Q1 FY2027 收入指引約 $387 億（按年 +100%），高過 LSEG 街估 $372 億；預期 AI 半導體收入 $260 億。FY2027 AI 收入展望由 $1,150 億上調至 $1,250 億。季度股息加 11% 至 $0.72，並授權最多 $200 億回購至 2027 年底",
-    "收入、經調整 EPS 同下季指引都勝街。週四盤前 $321.85（+1.73%；Yahoo Finance，約 07:45 ET）"
+    "淨銷售 $743.6 億（+12.7%）。整體可比銷售 +11.0%；剔除油價及匯率後 +7.7%，其中美國 +8.3%、加拿大 +4.8%、其他國際 +7.3%。會員費收入約 $14.1 億（去年 $13.3 億，+6.2%）",
+    "EPS $5.66 包含約 $0.73 一次性利益：IEEPA 關稅退款每股 $0.26、特別股息相關稅務利益 $0.34、股權薪酬稅務利益 $0.13。剔除後約 $4.93，大致符合街估。付費會員 8,460 萬（+4.0%），美國及加拿大續會率 92.4%",
+    "收入同 EPS 雙勝街，但盈利升幅主要靠一次性項目，股價反應平淡。週五盤前 $1,071.00（+0.44%；StockAnalysis，約 07:21 ET）"
    ],
-   "source": "來源：Broadcom IR／PR Newswire、CNBC、Benzinga、Yahoo Finance"
+   "source": "來源：Costco IR（GlobeNewswire）、SEC 8-K、StockAnalysis、Yahoo Finance、Benzinga"
   },
   {
-   "name": "Adobe（ADBE）",
-   "date": "12/9 收市後",
-   "change": "盤前 −5.52%",
+   "name": "RH（RH）",
+   "date": "12/10 收市後",
+   "change": "盤前 −10.43%",
    "changeTone": "down",
    "metrics": [
     {
      "label": "Sales",
-     "value": "$6.87B",
-     "note": "+10.9% YoY（去年 $61.94 億）· 勝街（Benzinga 街估 $68.3 億）",
-     "noteTone": "up"
+     "value": "$909.1M",
+     "note": "+2.9% YoY（去年 $8.838 億）· 遜街（街估約 $9.33 億）",
+     "noteTone": "down"
     },
     {
      "label": "經調整 EPS",
-     "value": "$6.38",
-     "note": "+16.0% YoY（去年 $5.50）· 勝街（Benzinga 街估 $6.33）；GAAP 攤薄 EPS $4.80（+7.9%，去年 $4.45）",
+     "value": "−$0.16",
+     "note": "轉虧（去年 $1.71）· 遜街（街估 $0.69）；GAAP 攤薄 EPS −$0.41（去年 $1.83）",
+     "noteTone": "down"
+    }
+   ],
+   "bullets": [
+    "收入增長低過公司指引中位數 5.5%。毛利率 40.9%，按年跌 3.2 個百分點；經調整 EBITDA $1.152 億，利潤率 12.7%（去年 17.6%）。CEO Gary Friedman 指按揭利率由 8 月下旬約 6.5% 升至 10 月中約 7.5%，拖累需求",
+    "下調 FY2026 展望：收入增長 2.7–3.2%；Q4 收入增長指引 7–9%。12/11 早上再以 8-K/A 修正全年經調整 EBITDA 利潤率展望至 12.7–13.0%（原 12.7–13.2%），並指 Q4 及其他全年展望不變",
+    "收入同盈利雙遜街，加上展望下調。週五盤前 $74.60（−10.43%；StockAnalysis，約 07:31 ET），並見 52 週低位"
+   ],
+   "source": "來源：RH IR／股東信（SEC 8-K）、SEC 8-K/A、Yahoo Finance／Investing.com、RTTNews、StockAnalysis"
+  },
+  {
+   "name": "Planet Labs（PL）",
+   "date": "12/10 收市後",
+   "change": "盤前 −13.03%",
+   "changeTone": "down",
+   "metrics": [
+    {
+     "label": "Sales",
+     "value": "$107.1M",
+     "note": "+32% YoY（去年 $8,125 萬）· 勝街（街估約 $1.04 億）",
+     "noteTone": "up"
+    },
+    {
+     "label": "非 GAAP EPS",
+     "value": "$0.01",
+     "note": "轉盈（去年 −$0.00）· 勝街（街估 −$0.03）；GAAP 每股虧損 $0.05（去年 $0.19）",
      "noteTone": "up"
     }
    ],
    "bullets": [
-    "全年收入紀錄 $266.4 億（+12%）。期末 ARR $281.0 億（+9.5%）。第四季訂閱收入 $66.5 億（+12%）：Creativity $30.1 億（+6%）、Productivity $19.5 億（+14%）、CXO $16.9 億（+20%）。FY2026 AI-first 收入按年多過三倍，超過 $4.5 億",
-    "Q1 FY2027 指引：收入 $73.0–73.5 億、經調整 EPS $7.30–7.35，高過街估 $71.0 億同 $6.78。但全年 FY2027 收入指引 $279.0–281.0 億，低過街估 $290.2 億；期末 ARR 預期只增長約 3%，Creativity 訂閱收入大致持平",
-    "季度勝街，但全年收入展望遜街。週四盤前 $196.61（−5.52%；Yahoo Finance，約 07:45 ET）"
+    "非 GAAP 毛利率 61%（去年 60%）；經調整 EBITDA 盈利 $930 萬（去年 $560 萬）。季末 backlog 約 $7.781 億，未計 11 月簽訂、公司史上最大嘅 €4.508 億歐洲國防及情報客戶合約擴展",
+    "Q4 收入指引 $1.13–1.18 億，低過街估約 $1.24 億；FY2027 收入指引 $4.30–4.35 億（+40–41%），上限定低過街估約 $4.38 億。公司指屬 backlog 轉收入時間差，並上調全年毛利率同經調整 EBITDA 展望",
+    "季度勝街並簽下大型合約，但收入指引遜街，盤後一度跌約 22%。週五盤前 $10.75（−13.03%；StockAnalysis，約 07:35 ET）"
    ],
-   "source": "來源：Adobe IR／SEC 8-K、RTTNews、Benzinga、Yahoo Finance"
+   "source": "來源：Planet IR／Business Wire（SEC 8-K）、MarketBeat、Seeking Alpha、StockAnalysis"
   }
  ],
- "upcoming": [
-  {
-   "date": "12/10",
-   "name": "Costco（COST）",
-   "note": "週四收市後：FY2027 首季，Alphastreet 街估 EPS $4.94、收入 $748.5 億；首季淨銷售已公布 +12.7% 至 $743.6 億，留意會員費收入同盈利能力"
-  },
-  {
-   "date": "12/10",
-   "name": "RH（RH）",
-   "note": "週四收市後：FY2026 第三季，官方電話會議 17:00 ET，附 CEO Gary Friedman 股東信"
-  }
- ],
- "upcomingNote": "只列今個星期（12/7–12/11，日期為美東）。Ciena（12/10 開市前）同 Broadcom、Adobe（12/9 收市後）已公布，見上面重點股。週五 12/11 無大型業績。今日 08:30 ET 公布 11 月 CPI。"
+ "upcoming": [],
+ "upcomingNote": ""
 }
