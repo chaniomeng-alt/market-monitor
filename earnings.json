@@ -1,87 +1,123 @@
 {
- "updated": "2026-12-11T20:40:00+08:00",
- "updatedLabel": "12/11 20:40",
- "focus": "週四受 AI 疑慮拖累，標普 500 跌 2.9%，納指跌逾 3%。週五期貨回穩：納指期貨升約 0.4%，標普 500 期貨升約 0.2%（Reuters，約 07:12 ET），油價大跌亦有助紓緩。業績方面，Costco 盤前微升約 0.4%，RH 盤前跌約 10.4%，Planet Labs 盤前跌約 13.0%（StockAnalysis，約 07:21–07:35 ET）。GameStop 因計劃以 ATM 方式發售最多 6 億股，盤前跌約 14%，屬融資消息而非業績。",
+ "updated": "2026-12-14T20:45:00+08:00",
+ "updatedLabel": "12/14 20:45",
+ "focus": "上週 AI 疑慮令標普 500 全週跌約 3.2%。週一早上期貨回穩向上：Investing.com 約 03:13 ET 報標普 500 期貨升約 0.8%、納指 100 期貨升約 0.8%、道指期貨升約 0.7%。今晚 Oracle 收市後公布業績，被視為 AI 交易嘅測試；週四 Micron 接力。本週歐洲央行、英倫銀行同日本央行亦料會加息，聯儲局議息預期偏鷹。業績方面，Zedge 盤前跌約 1.7%，Oracle 盤前升約 1.8%（StockAnalysis／StockSetups，約 07:19–07:23 ET）。",
  "stocks": [
   {
-   "name": "Costco（COST）",
-   "date": "12/10 收市後",
-   "change": "盤前 +0.44%",
-   "changeTone": "up",
+   "name": "Zedge（ZDGE）",
+   "date": "12/14 開市前",
+   "change": "盤前 −1.69%",
+   "changeTone": "down",
    "metrics": [
     {
      "label": "Sales",
-     "value": "$75.77B",
-     "note": "+12.6% YoY（總收入，含會員費）· 勝街（街估約 $749–750 億）",
+     "value": "$7.73M",
+     "note": "+1.6% YoY · 略勝街（街估約 $7.68M）",
+     "noteTone": "up"
+    },
+    {
+     "label": "GAAP 攤薄 EPS",
+     "value": "−$0.02",
+     "note": "轉虧（去年 $0.06）· 非 GAAP 攤薄 EPS 約收支平衡（去年 $0.07）",
+     "noteTone": "down"
+    }
+   ],
+   "bullets": [
+    "訂閱收入 +16.4% 至 $1.8M，活躍訂閱 +30.9% 至約 140 萬，ARPMAU +21.9%；廣告收入 −6.7% 至 $4.8M，抵銷部分增長。新興 DataSeeds.AI 業務收入 +934% 至 $0.33M，基數仍細",
+    "GAAP 經營虧損 $0.3M（去年經營盈利 $0.9M），主要因付費用戶獲取開支增加、部分人手重新分類為研發、投資 DataSeeds 及若干一次性成本。經調整 EBITDA $0.2M（去年 $1.2M）；自由現金流 −23.1% 至 $0.5M。季末現金 $28.3M，無負債",
+    "季後取得公司史上最大 DataSeeds 訂單（歐洲新客戶）。公司指會調節付費用戶獲取開支。週一盤前 $2.32（−1.69%；StockAnalysis，約 07:19 ET）"
+   ],
+   "source": "來源：Zedge IR／ACCESS Newswire、SEC 8-K、Benzinga、StockAnalysis"
+  },
+  {
+   "name": "National Beverage（FIZZ）",
+   "date": "12/10 公布",
+   "change": "12/11 收市 −11.16%",
+   "changeTone": "down",
+   "metrics": [
+    {
+     "label": "Sales",
+     "value": "$310.9M",
+     "note": "+7.8% YoY（去年 $2.883 億）· 勝街（街估約 $3.071 億）",
      "noteTone": "up"
     },
     {
      "label": "攤薄 EPS",
-     "value": "$5.66",
-     "note": "+25.8% YoY（去年 $4.50）· 勝街（街估約 $4.94–4.96）",
-     "noteTone": "up"
-    }
-   ],
-   "bullets": [
-    "淨銷售 $743.6 億（+12.7%）。整體可比銷售 +11.0%；剔除油價及匯率後 +7.7%，其中美國 +8.3%、加拿大 +4.8%、其他國際 +7.3%。會員費收入約 $14.1 億（去年 $13.3 億，+6.2%）",
-    "EPS $5.66 包含約 $0.73 一次性利益：IEEPA 關稅退款每股 $0.26、特別股息相關稅務利益 $0.34、股權薪酬稅務利益 $0.13。剔除後約 $4.93，大致符合街估。付費會員 8,460 萬（+4.0%），美國及加拿大續會率 92.4%",
-    "收入同 EPS 雙勝街，但盈利升幅主要靠一次性項目，股價反應平淡。週五盤前 $1,071.00（+0.44%；StockAnalysis，約 07:21 ET）"
-   ],
-   "source": "來源：Costco IR（GlobeNewswire）、SEC 8-K、StockAnalysis、Yahoo Finance、Benzinga"
-  },
-  {
-   "name": "RH（RH）",
-   "date": "12/10 收市後",
-   "change": "盤前 −10.43%",
-   "changeTone": "down",
-   "metrics": [
-    {
-     "label": "Sales",
-     "value": "$909.1M",
-     "note": "+2.9% YoY（去年 $8.838 億）· 遜街（街估約 $9.33 億）",
-     "noteTone": "down"
-    },
-    {
-     "label": "經調整 EPS",
-     "value": "−$0.16",
-     "note": "轉虧（去年 $1.71）· 遜街（街估 $0.69）；GAAP 攤薄 EPS −$0.41（去年 $1.83）",
+     "value": "$0.36",
+     "note": "−26.5% YoY（去年 $0.49）· 遜街（街估約 $0.45）",
      "noteTone": "down"
     }
    ],
    "bullets": [
-    "收入增長低過公司指引中位數 5.5%。毛利率 40.9%，按年跌 3.2 個百分點；經調整 EBITDA $1.152 億，利潤率 12.7%（去年 17.6%）。CEO Gary Friedman 指按揭利率由 8 月下旬約 6.5% 升至 10 月中約 7.5%，拖累需求",
-    "下調 FY2026 展望：收入增長 2.7–3.2%；Q4 收入增長指引 7–9%。12/11 早上再以 8-K/A 修正全年經調整 EBITDA 利潤率展望至 12.7–13.0%（原 12.7–13.2%），並指 Q4 及其他全年展望不變",
-    "收入同盈利雙遜街，加上展望下調。週五盤前 $74.60（−10.43%；StockAnalysis，約 07:31 ET），並見 52 週低位"
+    "箱數銷量 +4%，Power+ 品牌同品牌碳酸汽水帶動銷售，平均售價亦上升。淨利潤 $3,359 萬（去年 $4,636 萬）",
+    "毛利 $9,800 萬（去年 $1.092 億），毛利率 31.5%（去年 37.9%）。公司指包裝成本（主要係鋁）拖低毛利率逾 760 個基點，燃料及運費上升亦推高運輸開支；經營利潤 −17% 至 $5,300 萬。公司指近期鋁期貨回落加上售價調整，有望支持未來幾季利潤率改善",
+    "收入勝街但盈利遜街，市場聚焦成本壓力。12/11（週五）收市 $35.19（−11.16%；StockAnalysis）"
    ],
-   "source": "來源：RH IR／股東信（SEC 8-K）、SEC 8-K/A、Yahoo Finance／Investing.com、RTTNews、StockAnalysis"
+   "source": "來源：National Beverage 新聞稿（SEC 8-K）、RTTNews、Investor's Business Daily、AInvest、StockAnalysis"
   },
   {
-   "name": "Planet Labs（PL）",
-   "date": "12/10 收市後",
-   "change": "盤前 −13.03%",
+   "name": "Johnson Outdoors（JOUT）",
+   "date": "12/11 開市前",
+   "change": "12/11 收市 −27.80%",
    "changeTone": "down",
    "metrics": [
     {
      "label": "Sales",
-     "value": "$107.1M",
-     "note": "+32% YoY（去年 $8,125 萬）· 勝街（街估約 $1.04 億）",
-     "noteTone": "up"
+     "value": "$103.9M",
+     "note": "−23.5% YoY（去年 $1.358 億）· 遜街（街估約 $1.276 億）",
+     "noteTone": "down"
     },
     {
-     "label": "非 GAAP EPS",
-     "value": "$0.01",
-     "note": "轉盈（去年 −$0.00）· 勝街（街估 −$0.03）；GAAP 每股虧損 $0.05（去年 $0.19）",
-     "noteTone": "up"
+     "label": "GAAP 每股虧損",
+     "value": "−$1.24",
+     "note": "虧損收窄（去年 −$2.83）· 遜街",
+     "noteTone": "down"
     }
    ],
    "bullets": [
-    "非 GAAP 毛利率 61%（去年 60%）；經調整 EBITDA 盈利 $930 萬（去年 $560 萬）。季末 backlog 約 $7.781 億，未計 11 月簽訂、公司史上最大嘅 €4.508 億歐洲國防及情報客戶合約擴展",
-    "Q4 收入指引 $1.13–1.18 億，低過街估約 $1.24 億；FY2027 收入指引 $4.30–4.35 億（+40–41%），上限定低過街估約 $4.38 億。公司指屬 backlog 轉收入時間差，並上調全年毛利率同經調整 EBITDA 展望",
-    "季度勝街並簽下大型合約，但收入指引遜街，盤後一度跌約 22%。週五盤前 $10.75（−13.03%；StockAnalysis，約 07:35 ET）"
+    "第四季淨虧損 $1,270 萬，淨利率 −12.2%（去年 −21.4%）；毛利率 32.9%。釣魚業務銷售 $7,060 萬（−30.2%），係主要拖累；潛水 $2,020 萬（−11.2%）；露營及水上運動 $1,310 萬（+10.1%）",
+    "管理層指第四季仍錄得經營虧損，但剔除 $1,560 萬關稅退款後，經營表現按年改善 $670 萬。全年銷售 +6% 至 $6.29 億",
+    "第四季收入同盈利大幅遜街。12/11（週五）收市 $30.38（−27.80%；StockAnalysis），並見 52 週低位 $29.00"
    ],
-   "source": "來源：Planet IR／Business Wire（SEC 8-K）、MarketBeat、Seeking Alpha、StockAnalysis"
+   "source": "來源：Johnson Outdoors IR／GlobeNewswire、Seeking Alpha、AlphaStreet、Digrin、StockAnalysis"
   }
  ],
- "upcoming": [],
+ "upcoming": [
+  {
+   "date": "12/14",
+   "name": "Oracle（ORCL）",
+   "note": "週一收市後：公司指引 Q2 收入增長 30–34%；上季 RPO $6,640 億。AI 雲端需求、資本開支同現金流係焦點，盤前升約 1.8%"
+  },
+  {
+   "date": "12/15",
+   "name": "HEICO（HEI）",
+   "note": "週二收市後：航空零件及電子業務需求"
+  },
+  {
+   "date": "12/16",
+   "name": "Progressive（PGR）· Jabil（JBL）",
+   "note": "週三開市前：PGR 保費及承保利潤率；JBL AI 硬件及電子製造代工訂單"
+  },
+  {
+   "date": "12/16",
+   "name": "Lennar（LEN）",
+   "note": "週三收市後：公司指引交付 22,000–23,000 間屋、毛利率約 15.5–16.0%；按揭利率同銷售優惠"
+  },
+  {
+   "date": "12/17",
+   "name": "Accenture（ACN）",
+   "note": "週四開市前：企業 IT 及 AI 顧問訂單"
+  },
+  {
+   "date": "12/17",
+   "name": "Micron（MU）· Nike（NKE）",
+   "note": "週四收市後：MU 指引 Q1 收入 $615 億 ± $15 億，記憶體同 AI 需求；NKE 扭轉進度同毛利率"
+  },
+  {
+   "date": "12/18",
+   "name": "Carnival（CCL）· Darden（DRI）",
+   "note": "週五開市前：郵輪及餐飲消費，反映消費者酌情開支"
+  }
+ ],
  "upcomingNote": ""
 }
