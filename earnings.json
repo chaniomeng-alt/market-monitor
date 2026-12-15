@@ -1,102 +1,101 @@
 {
- "updated": "2026-12-14T20:45:00+08:00",
- "updatedLabel": "12/14 20:45",
- "focus": "上週 AI 疑慮令標普 500 全週跌約 3.2%。週一早上期貨回穩向上：Investing.com 約 03:13 ET 報標普 500 期貨升約 0.8%、納指 100 期貨升約 0.8%、道指期貨升約 0.7%。今晚 Oracle 收市後公布業績，被視為 AI 交易嘅測試；週四 Micron 接力。本週歐洲央行、英倫銀行同日本央行亦料會加息，聯儲局議息預期偏鷹。業績方面，Zedge 盤前跌約 1.7%，Oracle 盤前升約 1.8%（StockAnalysis／StockSetups，約 07:19–07:23 ET）。",
+ "updated": "2026-12-15T20:41:00+08:00",
+ "updatedLabel": "12/15 20:41",
+ "focus": "週一三大指數齊跌：標普 500 同納指各跌 1.2%，道指跌 1.01%，市場仍擔心聯儲局明年再加息。週二早上 Oracle 業績勝街帶動期貨回升，TipRanks 05:30 ET 報納指 100 期貨 +0.42%、標普 500 期貨 +0.45%、道指期貨 +0.46%。今日焦點係 11 月 PPI，市場預期按月 −0.2%、按年 +5.9%。Oracle 盤前升約 3.8%，Dave & Buster's 升約 18%，Kestra 跌約 18%（StockAnalysis，約 07:15–07:38 ET）。今晚收市後 HEICO、Nordson 公布，週四 Micron 接力。",
  "stocks": [
   {
-   "name": "Zedge（ZDGE）",
-   "date": "12/14 開市前",
-   "change": "盤前 −1.69%",
-   "changeTone": "down",
+   "name": "Oracle（ORCL）",
+   "date": "12/14 收市後",
+   "change": "盤前 +3.81%",
+   "changeTone": "up",
    "metrics": [
     {
      "label": "Sales",
-     "value": "$7.73M",
-     "note": "+1.6% YoY · 略勝街（街估約 $7.68M）",
+     "value": "$22.1B",
+     "note": "+38% YoY（去年 $160.6 億）· 勝街（街估約 $213.2 億）",
      "noteTone": "up"
     },
     {
-     "label": "GAAP 攤薄 EPS",
-     "value": "−$0.02",
-     "note": "轉虧（去年 $0.06）· 非 GAAP 攤薄 EPS 約收支平衡（去年 $0.07）",
+     "label": "非 GAAP EPS",
+     "value": "$2.04",
+     "note": "+33% YoY（剔除去年一次性收益計）· 勝街（街估 $1.89）",
+     "noteTone": "up"
+    }
+   ],
+   "bullets": [
+    "雲端收入 +80% 至 $143 億，其中雲端基礎設施（IaaS）+146% 至 $100 億，雲端應用（SaaS）+10% 至 $43 億；雲端收入勝街（StreetAccount 預期 $133.9 億）。GAAP 經營利潤 +57% 至 $74 億",
+    "GAAP 攤薄 EPS $1.58（去年 $2.10）。非 GAAP EPS 按年 +33%，係剔除去年同期出售 Ampere 股權 $27 億稅前收益後計",
+    "RPO（未確認收入）$6,380 億，按年 +$1,150 億，但較上季 $6,640 億跌約 4%，亦低過街估約 $6,918 億。季內新簽雲端基礎設施合約 $420 億，客戶包括 Google、Meta",
+    "自由現金流 −$244 億，因提早交付數據中心容量令資本開支提前；全年 FY27 資本開支指引維持 $900–950 億。季內發股及發債共籌 $200 億，財務總監指公司已 fully funded",
+    "Q3 指引：收入增長 36–40%，中位數約 $237.2 億，高過街估 $233.5 億；非 GAAP EPS $2.03–2.11（美元計）。週二盤前 $102.36（+3.81%；StockAnalysis，07:38 ET）"
+   ],
+   "source": "來源：Oracle IR 新聞稿、CNBC、Seeking Alpha、TipRanks、StockAnalysis"
+  },
+  {
+   "name": "Dave & Buster's（PLAY）",
+   "date": "12/14 收市後",
+   "change": "盤前 +18.04%",
+   "changeTone": "up",
+   "metrics": [
+    {
+     "label": "Sales",
+     "value": "$449.4M",
+     "note": "+0.4% YoY（去年 $4.477 億）· 略勝街（街估約 $4.487 億）",
+     "noteTone": "up"
+    },
+    {
+     "label": "經調整攤薄 EPS",
+     "value": "−$1.46",
+     "note": "虧損擴大（去年 −$1.15）· 略遜街（Benzinga 街估虧損 $1.45）",
      "noteTone": "down"
     }
    ],
    "bullets": [
-    "訂閱收入 +16.4% 至 $1.8M，活躍訂閱 +30.9% 至約 140 萬，ARPMAU +21.9%；廣告收入 −6.7% 至 $4.8M，抵銷部分增長。新興 DataSeeds.AI 業務收入 +934% 至 $0.33M，基數仍細",
-    "GAAP 經營虧損 $0.3M（去年經營盈利 $0.9M），主要因付費用戶獲取開支增加、部分人手重新分類為研發、投資 DataSeeds 及若干一次性成本。經調整 EBITDA $0.2M（去年 $1.2M）；自由現金流 −23.1% 至 $0.5M。季末現金 $28.3M，無負債",
-    "季後取得公司史上最大 DataSeeds 訂單（歐洲新客戶）。公司指會調節付費用戶獲取開支。週一盤前 $2.32（−1.69%；StockAnalysis，約 07:19 ET）"
+    "同店銷售 −2.9%；管理層估計剔除萬聖節落喺星期六嘅不利影響後約 −2.0%，係連續第二季按季改善。餐飲同店銷售連續第六季增長，翻新店表現繼續跑贏整體",
+    "GAAP 淨虧損 $5,730 萬，每股 −$1.64（去年 −$1.23）；經調整 EBITDA $4,610 萬（去年 $5,890 萬）。經營虧損 $4,130 萬（去年 $1,670 萬）",
+    "管理層指已落實約 $4,500 萬成本節省，係上季嘅三倍；季末現金 $1,090 萬，循環信貸未用額度 $4.56 億。股價上升主要反映市場睇好轉捩故事，即使業績數字好參差",
+    "週二盤前 $6.02（+18.04%；StockAnalysis，07:34 ET）。Benzinga 05:34 ET 報約 +14.9%"
    ],
-   "source": "來源：Zedge IR／ACCESS Newswire、SEC 8-K、Benzinga、StockAnalysis"
+   "source": "來源：Dave & Buster's IR／GlobeNewswire、SEC 8-K、Benzinga、Investing.com、StockAnalysis"
   },
   {
-   "name": "National Beverage（FIZZ）",
-   "date": "12/10 公布",
-   "change": "12/11 收市 −11.16%",
+   "name": "Kestra Medical（KMTS）",
+   "date": "12/14 收市後",
+   "change": "盤前 −18.09%",
    "changeTone": "down",
    "metrics": [
     {
      "label": "Sales",
-     "value": "$310.9M",
-     "note": "+7.8% YoY（去年 $2.883 億）· 勝街（街估約 $3.071 億）",
+     "value": "$33.8M",
+     "note": "+50% YoY",
      "noteTone": "up"
-    },
-    {
-     "label": "攤薄 EPS",
-     "value": "$0.36",
-     "note": "−26.5% YoY（去年 $0.49）· 遜街（街估約 $0.45）",
-     "noteTone": "down"
-    }
-   ],
-   "bullets": [
-    "箱數銷量 +4%，Power+ 品牌同品牌碳酸汽水帶動銷售，平均售價亦上升。淨利潤 $3,359 萬（去年 $4,636 萬）",
-    "毛利 $9,800 萬（去年 $1.092 億），毛利率 31.5%（去年 37.9%）。公司指包裝成本（主要係鋁）拖低毛利率逾 760 個基點，燃料及運費上升亦推高運輸開支；經營利潤 −17% 至 $5,300 萬。公司指近期鋁期貨回落加上售價調整，有望支持未來幾季利潤率改善",
-    "收入勝街但盈利遜街，市場聚焦成本壓力。12/11（週五）收市 $35.19（−11.16%；StockAnalysis）"
-   ],
-   "source": "來源：National Beverage 新聞稿（SEC 8-K）、RTTNews、Investor's Business Daily、AInvest、StockAnalysis"
-  },
-  {
-   "name": "Johnson Outdoors（JOUT）",
-   "date": "12/11 開市前",
-   "change": "12/11 收市 −27.80%",
-   "changeTone": "down",
-   "metrics": [
-    {
-     "label": "Sales",
-     "value": "$103.9M",
-     "note": "−23.5% YoY（去年 $1.358 億）· 遜街（街估約 $1.276 億）",
-     "noteTone": "down"
     },
     {
      "label": "GAAP 每股虧損",
-     "value": "−$1.24",
-     "note": "虧損收窄（去年 −$2.83）· 遜街",
+     "value": "−$0.60",
+     "note": "虧損收窄（去年 −$0.64）",
      "noteTone": "down"
     }
    ],
    "bullets": [
-    "第四季淨虧損 $1,270 萬，淨利率 −12.2%（去年 −21.4%）；毛利率 32.9%。釣魚業務銷售 $7,060 萬（−30.2%），係主要拖累；潛水 $2,020 萬（−11.2%）；露營及水上運動 $1,310 萬（+10.1%）",
-    "管理層指第四季仍錄得經營虧損，但剔除 $1,560 萬關稅退款後，經營表現按年改善 $670 萬。全年銷售 +6% 至 $6.29 億",
-    "第四季收入同盈利大幅遜街。12/11（週五）收市 $30.38（−27.80%；StockAnalysis），並見 52 週低位 $29.00"
+    "穿戴式心臟除顫器（WCD）收入增長，公司歸功於市場擴張、搶佔份額、新增銷售區域同每次配置收入上升。毛利率 58.2%（去年 50.6%）",
+    "GAAP 淨虧損 $3,600 萬（去年 $3,280 萬）；經調整 EBITDA 虧損 $2,100 萬（去年 $1,970 萬）。GAAP 經營開支 $5,570 萬（去年 $4,320 萬），主要因商業擴張。季末現金及投資 $2.25 億",
+    "FY27 收入指引上調至 $1.43 億，即按年增長 50%。收入增長同指引上調，但市場仍聚焦虧損，盤後曾跌約 11%",
+    "週二盤前 $23.44（−18.09%；StockAnalysis，07:15 ET）"
    ],
-   "source": "來源：Johnson Outdoors IR／GlobeNewswire、Seeking Alpha、AlphaStreet、Digrin、StockAnalysis"
+   "source": "來源：Kestra Medical IR／GlobeNewswire、SEC 8-K、Unusual Whales、Benzinga、StockAnalysis"
   }
  ],
  "upcoming": [
   {
-   "date": "12/14",
-   "name": "Oracle（ORCL）",
-   "note": "週一收市後：公司指引 Q2 收入增長 30–34%；上季 RPO $6,640 億。AI 雲端需求、資本開支同現金流係焦點，盤前升約 1.8%"
-  },
-  {
    "date": "12/15",
-   "name": "HEICO（HEI）",
-   "note": "週二收市後：航空零件及電子業務需求"
+   "name": "HEICO（HEI）· Nordson（NDSN）· Worthington（WOR）",
+   "note": "週二收市後：HEI 航空零件需求，市場留意佢能否延續連續勝街；NDSN 精密點膠及工業設備訂單；WOR 建築及消費產品"
   },
   {
    "date": "12/16",
-   "name": "Progressive（PGR）· Jabil（JBL）",
-   "note": "週三開市前：PGR 保費及承保利潤率；JBL AI 硬件及電子製造代工訂單"
+   "name": "Jabil（JBL）",
+   "note": "週三開市前：AI 硬件及電子製造代工訂單"
   },
   {
    "date": "12/16",
@@ -105,13 +104,13 @@
   },
   {
    "date": "12/17",
-   "name": "Accenture（ACN）",
-   "note": "週四開市前：企業 IT 及 AI 顧問訂單"
+   "name": "Accenture（ACN）· General Mills（GIS）· CarMax（KMX）",
+   "note": "週四開市前：ACN 企業 IT 及 AI 顧問訂單；GIS 包裝食品需求；KMX 二手車銷售"
   },
   {
    "date": "12/17",
    "name": "Micron（MU）· Nike（NKE）",
-   "note": "週四收市後：MU 指引 Q1 收入 $615 億 ± $15 億，記憶體同 AI 需求；NKE 扭轉進度同毛利率"
+   "note": "週四收市後：MU 記憶體同 AI 需求；NKE 扭轉進度同毛利率"
   },
   {
    "date": "12/18",
