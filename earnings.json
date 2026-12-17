@@ -1,111 +1,100 @@
 {
- "updated": "2026-12-16T20:38:00+08:00",
- "updatedLabel": "12/16 20:38",
- "focus": "週二美股收低，週三早上期貨回升，AI 交易回暖：Benzinga 報標普 500 期貨 +0.80%、納指 100 期貨 +1.23%，盤前 SPY +0.82%、QQQ +1.20%、DIA +0.38%。今日 08:30 ET 公布零售銷售，之後有聯儲局 Bowman 講話同初值 PMI。市場焦點係 Jabil 業績大勝兼大幅上調 FY27 指引，盤前升約 10.9%；Worthington 盤前升約 16.0%，HEICO 雖然勝街但盤前跌約 5.2%。今晚收市後 Lennar 公布，週四 Accenture 開市前、Micron 同 Nike 收市後接力（Benzinga、StockAnalysis，約 07:15–07:36 ET）。",
+ "updated": "2026-12-17T20:45:00+08:00",
+ "updatedLabel": "12/17 20:45",
+ "focus": "週三美股收高，道指升超過 200 點，資訊科技、通訊服務同金融領漲。週四早上期貨繼續向上，AI 交易回暖：Yahoo Finance 約 07:34–07:44 ET 報標普 500 期貨 +1.30%、納指 100 期貨 +1.97%，盤前 SPY +1.31%、QQQ +1.92%、DIA +0.75%。Benzinga 指特朗普批准 Amazon 同 Microsoft 加入白宮超級智能協議，10 年期美債孳息 4.94%，CME FedWatch 顯示市場預期聯儲局 1 月議息加息機會約 82.7%。業績方面，Accenture 盤前升約 6.6%，CarMax 升約 8.9%，Lennar 業績大遜並跌約 6.5%。今晚收市後 Micron 同 Nike 公布，週五開市前有 Carnival 同 Darden。",
  "stocks": [
   {
-   "name": "Jabil（JBL）",
-   "date": "12/16 開市前",
-   "change": "盤前 +10.88%",
+   "name": "Accenture（ACN）",
+   "date": "12/17 開市前",
+   "change": "盤前 +6.63%",
    "changeTone": "up",
    "metrics": [
     {
      "label": "Sales",
-     "value": "$12.5B",
-     "note": "+51.1% YoY（去年 $83.05 億）· 大勝街（TheFly 街估 $110.1 億）",
-     "noteTone": "up"
-    },
-    {
-     "label": "核心攤薄 EPS",
-     "value": "$4.96",
-     "note": "+74.0% YoY（去年 $2.85）· 大勝街（街估 $4.05）",
-     "noteTone": "up"
-    }
-   ],
-   "bullets": [
-    "GAAP 攤薄 EPS $3.88，去年 $1.35，按年約 +187%；GAAP 經營收入 $5.98 億（去年 $2.83 億），GAAP 經營利潤率 4.8%（去年 3.4%）",
-    "核心經營收入 $7.35 億（去年 $4.54 億），核心經營利潤率 5.9%（去年 5.5%）。行政總裁指八個終端市場有七個按年增長，增長來自客戶需求加快、供應鏈執行、搶佔份額同新產能表現好過預期",
-    "FY27 全年指引大幅上調：收入由 $445 億升至 $504 億（街估約 $447.8 億）；核心 EPS 由 $17.55 升至 $22.25（街估 $17.69）；核心經營利潤率 6.5%；經調整自由現金流超過 $18 億。AI 相關收入預期約 $276 億，按年 +92%",
-    "Q2 指引：收入 $115–125 億（街估 $106.3 億）；核心 EPS $4.79–5.39（街估 $3.85），同樣遠高過市場預期",
-    "週三盤前 $263.40（+10.88%；StockAnalysis，07:35 ET）"
-   ],
-   "source": "來源：Jabil Business Wire 新聞稿（經 StockAnalysis）、TheFly／TipRanks、StockAnalysis"
-  },
-  {
-   "name": "Worthington Enterprises（WOR）",
-   "date": "12/15 收市後",
-   "change": "盤前 +16.02%",
-   "changeTone": "up",
-   "metrics": [
-    {
-     "label": "Sales",
-     "value": "$381.1M",
-     "note": "+16.4% YoY（去年 $3.275 億）· 勝街（Nexqual 街估，勝 7.0%）",
-     "noteTone": "up"
-    },
-    {
-     "label": "經調整攤薄 EPS",
-     "value": "$0.90",
-     "note": "+38.5% YoY（去年 $0.65）· 勝街（Nexqual 街估，勝 26.8%）",
-     "noteTone": "up"
-    }
-   ],
-   "bullets": [
-    "收入包括收購貢獻 $2,030 萬，剔除後自然增長 10.2%。GAAP 攤薄 EPS $0.87（去年 $0.55），淨盈利 +57% 至 $4,260 萬",
-    "經調整 EBITDA +33% 至 $8,030 萬。Building Performance Solutions 收入 +17.7% 至 $2.443 億（自然增長 7.9%）；Trade & Specialty Solutions 收入 +14.0% 至 $1.368 億",
-    "聯營公司權益收益 $3,880 萬，按年多 $970 萬，主要來自 WAVE 同 ClarkDietrich。自由現金流 $2,750 萬（去年 $3,910 萬）；季末現金 $7,580 萬，循環信貸未動用",
-    "管理層提到數據中心液冷方案係增長機會之一。週三盤前 $63.00（+16.02%；StockAnalysis，07:15 ET）；盤後曾升約 11%"
-   ],
-   "source": "來源：Worthington Enterprises GlobeNewswire 新聞稿、Nexqual（SEC 8-K）、StockAnalysis"
-  },
-  {
-   "name": "HEICO（HEI）",
-   "date": "12/15 收市後",
-   "change": "盤前 −5.16%",
-   "changeTone": "down",
-   "metrics": [
-    {
-     "label": "Sales",
-     "value": "$1.46B",
-     "note": "+21% YoY（去年 $12.094 億）· 勝街（街估約 $14.3 億）",
+     "value": "$19.44B",
+     "note": "+4% YoY（本地貨幣 +5%）· 勝街（Benzinga 街估 $193.26 億）",
      "noteTone": "up"
     },
     {
      "label": "GAAP 攤薄 EPS",
-     "value": "$1.77",
-     "note": "+33% YoY（去年 $1.33）· 勝街（街估 $1.65）",
+     "value": "$4.06",
+     "note": "+15% YoY（去年 $3.54）· 勝街（Benzinga 街估 $3.93）",
      "noteTone": "up"
     }
    ],
    "bullets": [
-    "收入、經營收入同淨盈利都創新高：經營收入 +35% 至 $3.769 億，經營利潤率 25.8%（去年 23.1%）；淨盈利 +33% 至 $2.504 億",
-    "Electronic Technologies Group 收入 +35% 至 $5.21 億，自然增長 25%，經營收入 +72%，利潤率 29.6%（去年 23.3%）。較大嘅 Flight Support Group 收入 +14% 至 $9.528 億，自然增長 9%",
-    "雖然 headline 勝街，Investor's Business Daily 指自然銷售同 Flight Support Group 收入遜預期，股價回落；Investing.com 則認為勝街可能已被市場預先反映。半年度股息加 8% 至 $0.14",
-    "FY27 展望只講兩個分部收入都會增長，冇提供具體數字。週三盤前 $339.04（−5.16%；StockAnalysis，07:36 ET）；盤後約 −3.5%"
+    "新訂單 $215 億（去年 $209 億），按年 +2%（本地貨幣 +4%），有 32 個單季客戶訂單達 $1 億或以上。CNBC TV18 指顧問訂單 +9.2% 至 $107.9 億，管理服務訂單 −3.6% 至 $106.6 億",
+    "GAAP 經營利潤率 17.2%，按年升 190 點子。分部方面，Health & Public Service 收入 +9.3%，Communications, Media & Technology +6.8%；Financial Services 只 +0.5%，Products 持平，兩者都遜預期",
+    "全年 FY27 本地貨幣收入增長指引維持 3–6%；攤薄 EPS 指引改為 $14.11–14.53，反映約 2% 負面匯率影響，剔除匯率後指引不變（$14.39–14.81），但新指引中位數 $14.32 低過街估 $14.62。Q2 收入指引 $178.5–185 億，低過街估 $186.9 億",
+    "自由現金流 $7.8 億，按年 −48%；季內回饋股東 $28 億。週四盤前 $235.64（+6.63%；Yahoo Finance，07:43 ET）"
    ],
-   "source": "來源：HEICO IR、Investing.com／Yahoo Finance、Investor's Business Daily、MLQ.ai、StockAnalysis"
+   "source": "來源：Accenture Business Wire 新聞稿（經 FT）、Benzinga、Yahoo Finance／Investing.com、CNBC TV18、Yahoo Finance 報價"
+  },
+  {
+   "name": "CarMax（KMX）",
+   "date": "12/17 開市前",
+   "change": "盤前 +8.88%",
+   "changeTone": "up",
+   "metrics": [
+    {
+     "label": "Sales",
+     "value": "$6.68B",
+     "note": "+15.3% YoY（去年 $57.94 億）· 勝街（Zacks 街估 $65 億）",
+     "noteTone": "up"
+    },
+    {
+     "label": "經調整攤薄 EPS",
+     "value": "$0.76",
+     "note": "+46.2% YoY（去年 $0.52）· 大勝街（Zacks 街估 $0.40）",
+     "noteTone": "up"
+    }
+   ],
+   "bullets": [
+    "GAAP 攤薄 EPS $0.58，去年 $0.43，按年 +34.9%。經調整數字剔除終止舊退休金計劃嘅非現金結算成本同重組費用",
+    "零售二手車銷量 +14.4% 至 193,935 架，同店零售二手車銷量 +13.5%，公司指主要靠更有競爭力嘅定價同可售庫存增加；但每架零售二手車毛利 −$74 至 $2,161。批發銷量 +12.2%",
+    "CarMax Auto Finance 收入 −17.7% 至 $1.438 億，受剩餘價值出售時間轉移同撥備增加影響。季內恢復回購，回購 $5,370 萬",
+    "全年展望改善：FY27 每架零售毛利預期跌幅由少過 $200 收窄至今少過 $150；延長保養計劃每架毛利預期升約 $60（之前約 $35）。週四盤前 $53.85（+8.88%；Yahoo Finance，07:43 ET）"
+   ],
+   "source": "來源：CarMax Business Wire 新聞稿／SEC 8-K（經 Yahoo Finance）、MLQ.ai（引述 AP／Zacks、Investing.com）、Seeking Alpha、Yahoo Finance 報價"
+  },
+  {
+   "name": "Lennar（LEN）",
+   "date": "12/16 收市後",
+   "change": "盤前 −6.47%",
+   "changeTone": "down",
+   "metrics": [
+    {
+     "label": "Sales",
+     "value": "$7.65B",
+     "note": "−18% YoY（去年 $93.7 億）· 遜街（S&P Global 街估 $87.7 億）",
+     "noteTone": "down"
+    },
+    {
+     "label": "經調整攤薄 EPS",
+     "value": "$0.79",
+     "note": "−61% YoY（去年 $2.03）· 大遜街（S&P Global 街估 $1.43）",
+     "noteTone": "down"
+    }
+   ],
+   "bullets": [
+    "GAAP 攤薄 EPS $0.06，去年 $1.93；淨盈利 −97% 至 $1,400 萬。經調整 EPS 剔除 $1.63 億存貨減值同 $6,600 萬科技投資按市值虧損",
+    "交付 −16% 至 19,448 間，低過公司指引 22,000–23,000 間；新訂單 −20% 至 15,954 間，亦低過指引 19,500–20,500 間。房屋銷售毛利率 12.2%（去年 17.0%），低過指引 15.5–16.0%",
+    "行政總裁指按揭利率季內上升，買家信心受利率、通脹同中期選舉影響；持有期權地皮時間拉長推高土地成本，導致減值",
+    "Q1 FY27 指引：交付約 15,500 間、毛利率約 11%、平均售價約 $350,000；FY27 全年計劃交付約 70,000 間（FY26 為 77,670 間），公司指只會提供非常有限嘅指引。週三盤後曾跌 7.8%；週四盤前 $65.35（−6.47%；Yahoo Finance，07:43 ET）"
+   ],
+   "source": "來源：Lennar IR 新聞稿、StockAnalysis（引述 S&P Global）、Benzinga、Yahoo Finance 報價"
   }
  ],
  "upcoming": [
   {
-   "date": "12/16",
-   "name": "Lennar（LEN）· MillerKnoll（MLKN）",
-   "note": "週三收市後：LEN 房屋交付、毛利率同銷售優惠，反映樓市需求；MLKN 辦公室傢俬訂單"
-  },
-  {
-   "date": "12/17",
-   "name": "Accenture（ACN）· General Mills（GIS）· Cintas（CTAS）· CarMax（KMX）",
-   "note": "週四開市前：ACN 企業 IT 及 AI 顧問訂單；GIS 包裝食品需求；CTAS 制服及設施服務；KMX 二手車銷售"
-  },
-  {
    "date": "12/17",
    "name": "Micron（MU）· Nike（NKE）",
-   "note": "週四收市後：MU 記憶體同 AI 需求，係本週最受注目嘅業績；NKE 扭轉進度同毛利率"
+   "note": "週四收市後：MU 記憶體同 AI 需求，街估 EPS $38.30、收入 $620.7 億，係本週最受注目嘅業績，盤前 +2.72%；NKE 扭轉進度同毛利率，街估 EPS $0.38、收入 $110.9 億"
   },
   {
    "date": "12/18",
-   "name": "Carnival（CCL）· Darden（DRI）",
-   "note": "週五開市前：郵輪及餐飲消費，反映消費者酌情開支"
+   "name": "Carnival（CCL）· Darden（DRI）· Winnebago（WGO）",
+   "note": "週五開市前：郵輪、餐飲同休旅車消費，反映消費者酌情開支"
   }
  ],
  "upcomingNote": ""
