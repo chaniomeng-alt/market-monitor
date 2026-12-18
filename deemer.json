@@ -309,7 +309,7 @@
     },
     {
       "name": "MEDICAL TECH",
-      "kind": "hold",
+      "kind": "sector",
       "prices": [
         4956,
         5645,
